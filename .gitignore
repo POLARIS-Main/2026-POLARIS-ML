@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch
+*.pt
+*.pth
+
+# Data files (keep structure, ignore large data)
+data/*/
+!data/README.md
+!data/.gitkeep
+
+# Logs
+logs/*.log
+*.log
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# PyBullet temporary files
+*.urdf.tmp
+/tmp/
+
+# Model files (too large for git)
+models/*.pth
+models/*.pt
+models/*.onnx
+!models/README.md
+
+# Experiment results
+results/
+experiments/
+*.pkl
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml

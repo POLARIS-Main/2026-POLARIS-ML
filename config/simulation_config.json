@@ -1,0 +1,18 @@
+{
+  "pybullet": {
+    "gui": true,
+    "gravity": -9.81,
+    "time_step": 0.00416666,
+    "solver_iterations": 50,
+    "realtime": true
+  },
+  "data_logging": {
+    "enabled": true,
+    "sample_rate": 100,
+    "save_format": [
+      "json",
+      "csv"
+    ],
+    "auto_backup": true
+  }
+}

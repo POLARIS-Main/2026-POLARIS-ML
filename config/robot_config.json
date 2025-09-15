@@ -1,0 +1,33 @@
+{
+  "default_robot": {
+    "kinematics": {
+      "link1": 75.0,
+      "link2": 150.0,
+      "link3": 100.0,
+      "link4": 175.0
+    },
+    "dynamics": {
+      "link_masses": [
+        0.3,
+        0.8,
+        0.5,
+        0.0
+      ],
+      "max_joint_velocities": [
+        120,
+        60,
+        60
+      ],
+      "max_joint_torques": [
+        25,
+        50,
+        35
+      ],
+      "joint_friction": [
+        0.02,
+        0.02,
+        0.02
+      ]
+    }
+  }
+}
